@@ -36,7 +36,7 @@
     <div align="center">
 
 <a href="https://x.com/hazuki041126/status/2002013585363566912">
-    <img src="(https://sillysealren.carrd.co/assets/images/image01.jpg?v=4b7026cb)/>
+    <img src="https://sillysealren.carrd.co/assets/images/image01.jpg?v=4b7026cb/>
 
 </a>
 
