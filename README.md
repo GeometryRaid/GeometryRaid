@@ -32,8 +32,7 @@
 &emsp;
 &emsp;
 &emsp;
-    <a href="https://x.com/hazuki041126/status/2002013585363566912">
-    <div align="center">
+    
 
 <a href="https://x.com/hazuki041126/status/2002013585363566912">
    <div align="center">
@@ -41,17 +40,7 @@
 <a href="https://x.com/hazuki041126/status/2002013585363566912">
     <img src="https://pbs.twimg.com/media/G8iUvvyaMAAX8_Q?format=jpg&name=large"/>
 
-</a>
 
-put ur text here !! :3
-
-</div>
-
-</a>
-
-put ur text here !! :3
-
-</div>
 
 &emsp;
 &emsp;
