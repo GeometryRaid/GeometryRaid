@@ -34,7 +34,7 @@
 &emsp;
     
 
-<a href="https://x.com/hazuki041126/status/2002013585363566912">
+<a href="[https://x.com/undodo_0/status/2005259366686159353?a=R6LrGu4kMlIu1vylqmY&s=20">
    <div align="center">
 
 <a href="https://x.com/hazuki041126/status/2002013585363566912">
