@@ -54,7 +54,7 @@
 </a>
 
 $\color{blue}{\textsf{行かないで}}$
-
+$\color{blue}{\textsf{artist&emsp;@undodo_0}}$
 &emsp;
 &emsp;
 &emsp;
@@ -81,9 +81,6 @@ $\color{blue}{\textsf{行かないで}}$
 &emsp;
 &emsp;
 &emsp;
-</a>  
-
-$\color{blue}{\textsf{artist&emsp;@undodo_0}}$
 
 </div>
 
