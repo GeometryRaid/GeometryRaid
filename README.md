@@ -83,7 +83,7 @@ $\color{blue}{\textsf{行かないで}}$
 &emsp;
 </a>  
 
-$\color{blue}{\textsf{artist}}$
+$\color{blue}{\textsf{artist&emsp;@undodo_0}}$
 
 </div>
 
