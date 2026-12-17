@@ -53,7 +53,7 @@
 &emsp;
 </a>
 
-$\color{red}{\textsf{行かないで}$
+$\color{red}{\textsf{行かないで}}$
 
 $\color{red}{\textsf{artist&emsp;:&emsp;@hazuki041126}}$
 
