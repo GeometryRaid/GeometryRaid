@@ -55,7 +55,7 @@
 
 $\color{blue}{\textsf{行かないで}}$
 
-$\color{blue}{\textsf{artist&emsp;@_0}}$
+$\color{blue}{\textsf{artist@clickonpic}}$
 
 &emsp;
 &emsp;
