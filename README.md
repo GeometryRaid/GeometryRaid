@@ -54,8 +54,8 @@
 </a>
 
 $\color{blue}{\textsf{行かないで}}$
-$\color{blue}{\textsf{artist&emsp;@undodo_0}}$
-&emsp;
+$\color{blue}{\textsf{art belong to @ undodo_0}}$
+
 &emsp;
 &emsp;
 &emsp;
