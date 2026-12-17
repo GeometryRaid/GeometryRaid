@@ -38,7 +38,7 @@
    <div align="center">
 
 <a href="https://x.com/hazuki041126/status/2002013585363566912">
-    <img src="(https://pbs.twimg.com/media/HY2si5JaoAAmUzP?format=jpg&name=large" />
+    <img src="(https://pbs.twimg.com/media/HY2si5JaoAAmUzP?format=jpg&name=large"/>
 
 
 &emsp;
