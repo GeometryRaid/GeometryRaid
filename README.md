@@ -54,7 +54,8 @@
 </a>
 
 $\color{blue}{\textsf{行かないで}}$
-$\color{blue}{\textsf{art&emsp;}}$
+
+$\color{blue}{\textsf{artist&emsp;undodo_0}}$
 
 &emsp;
 &emsp;
