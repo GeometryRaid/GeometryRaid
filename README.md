@@ -71,8 +71,18 @@ $\color{blue}{\textsf{行かないで}}$
        
 <a href="https://x.com/undodo_0/status/2005259366686159353?a=R6LrGu4kMlIu1vylqmY&s=20">
     <img src="https://pbs.twimg.com/media/G9Qcw7_a0AARSrw?format=jpg&name=large"/>
-        
-    $\color{red}{\textsf{artist&emsp;:&emsp;@hazuki041126}}$
+    &emsp;
+&emsp;
+&emsp;
+&emsp;
+&emsp;
+&emsp;
+&emsp;
+&emsp;
+&emsp;
+&emsp;
+</a>        
+    $\color{blue}{\textsf{artist&emsp;:&emsp;@undodo_0}}$
 
 </div>
 
